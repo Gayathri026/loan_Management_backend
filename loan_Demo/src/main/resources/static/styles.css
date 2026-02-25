@@ -1,0 +1,117 @@
+:root {
+  --bg: #f1f5fb;
+  --card: #ffffff;
+  --text: #1c2b4a;
+  --muted: #586e9e;
+  --primary: #0a58ff;
+  --border: #dce5f5;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: linear-gradient(120deg, #eef4ff, #f7fbff);
+  color: var(--text);
+}
+
+.container {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  margin-top: 16px;
+  box-shadow: 0 10px 30px rgba(23, 56, 122, 0.08);
+}
+
+h1, h2, h3, p { margin: 0 0 8px; }
+header p { color: var(--muted); }
+
+.tabs { display: flex; gap: 8px; margin-bottom: 10px; }
+button, input, select {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 9px 12px;
+  font-size: 14px;
+}
+
+button { background: white; cursor: pointer; }
+button.active, .primary {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: white;
+}
+
+.grid {
+  display: grid;
+  gap: 10px;
+}
+
+.columns-2 {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  color: #284370;
+}
+
+.row-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.inline {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.table-wrap { overflow-x: auto; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  padding: 8px;
+  border-bottom: 1px solid #edf1f9;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+}
+.metric {
+  border: 1px solid #e2ebff;
+  background: #f7faff;
+  border-radius: 10px;
+  padding: 12px;
+}
+.metric span { color: var(--muted); display: block; margin-bottom: 4px; }
+.metric strong { font-size: 20px; }
+
+.feedback {
+  margin-top: 16px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #cce1ff;
+  background: #eaf3ff;
+  color: #0f3b83;
+}
+
+.hidden { display: none; }
+
+.actions { display: flex; gap: 6px; }
+.warn { background: #ffe7e7; border-color: #f6c8c8; color: #952626; }
